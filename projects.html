@@ -1,0 +1,577 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO -->
+    <meta name="description"
+        content="Explore Analytics Engineering projects by NDARISHIZE Olivier, including data pipelines, dbt transformations, data warehouses, and business analytics solutions.">
+
+    <meta name="author" content="NDARISHIZE Olivier">
+    <meta name="theme-color" content="#0b1020">
+
+    <!-- Social Media Preview -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Projects | NDARISHIZE Olivier">
+    <meta property="og:description"
+        content="Explore practical projects involving SQL, dbt, Python, BigQuery, PostgreSQL, and business analytics.">
+
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Projects">
+    <meta name="twitter:description"
+        content="See how I build data pipelines, transform raw data, and develop analytics solutions.">
+
+    <title>Projects</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+
+<body class="inner-page projects-page">
+
+    <!-- Navigation -->
+    <header class="header">
+        <nav class="navbar">
+            <a href="index.html" class="logo">NDARISHIZE<span>.</span></a>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="journey.html">My Journey</a></li>
+                <li><a href="skills.html">Skills</a></li>
+                <li><a href="projects.html" class="active">Projects</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+            <a href="contact.html" class="contact-btn">Let's Connect</a>
+
+            <button class="menu-toggle" id="menuToggle"
+                aria-label="Open navigation menu">
+                <i data-lucide="menu"></i>
+            </button>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Hero -->
+        <section class="projects-hero">
+            <div class="projects-hero-bg"></div>
+
+            <div class="projects-hero-content">
+                <span class="section-label">MY WORK</span>
+
+                <h1>
+                    Building Data Solutions
+                    <span>That Drive Better Decisions.</span>
+                </h1>
+
+                <p>
+                    I work with data from its raw state to trusted,
+                    business-ready models. These projects reflect how
+                    I approach data ingestion, transformation, modeling,
+                    quality, and analytics.
+                </p>
+
+                <a href="#featured-projects" class="projects-hero-link">
+                    Explore my projects
+                    <i data-lucide="arrow-down"></i>
+                </a>
+            </div>
+
+            <div class="hero-orbit orbit-one"></div>
+            <div class="hero-orbit orbit-two"></div>
+        </section>
+
+        <!-- Approach -->
+        <section class="project-approach">
+            <div class="section-heading">
+                <span class="section-label">MY APPROACH</span>
+                <h2>From Raw Data to Business Value</h2>
+                <p>
+                    I focus on building reliable data workflows that
+                    turn disconnected source data into useful information.
+                </p>
+            </div>
+
+            <div class="approach-flow">
+                <div class="approach-step">
+                    <span class="step-number">01</span>
+                    <i data-lucide="database"></i>
+                    <h3>Data Sources</h3>
+                    <p>Databases, files and APIs</p>
+                </div>
+
+                <div class="flow-arrow">
+                    <i data-lucide="arrow-right"></i>
+                </div>
+
+                <div class="approach-step">
+                    <span class="step-number">02</span>
+                    <i data-lucide="workflow"></i>
+                    <h3>Ingestion</h3>
+                    <p>Python and SQL pipelines</p>
+                </div>
+
+                <div class="flow-arrow">
+                    <i data-lucide="arrow-right"></i>
+                </div>
+
+                <div class="approach-step">
+                    <span class="step-number">03</span>
+                    <i data-lucide="layers"></i>
+                    <h3>Transformation</h3>
+                    <p>SQL, dbt and data quality</p>
+                </div>
+
+                <div class="flow-arrow">
+                    <i data-lucide="arrow-right"></i>
+                </div>
+
+                <div class="approach-step">
+                    <span class="step-number">04</span>
+                    <i data-lucide="chart-no-axes-combined"></i>
+                    <h3>Analytics</h3>
+                    <p>Trusted models and insights</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Projects -->
+        <section class="projects-section" id="featured-projects">
+            <div class="section-heading">
+                <span class="section-label">SELECTED WORK</span>
+                <h2>Featured Projects</h2>
+                <p>
+                    A closer look at the data solutions I have been
+                    building and the problems they are designed to solve.
+                </p>
+            </div>
+
+            <div class="featured-projects">
+
+                <!-- KivuCart -->
+                <article class="featured-project">
+                    <div class="project-visual kivucart-visual">
+                        <div class="visual-top">
+                            <span>KIVUCART</span>
+                            <span class="visual-dot"></span>
+                        </div>
+
+                        <div class="visual-title">
+                            <span>ECOMMERCE DATA PLATFORM</span>
+                            <h3>One view of the business.</h3>
+                        </div>
+
+                        <div class="visual-grid">
+                            <div class="visual-metric">
+                                <i data-lucide="shopping-cart"></i>
+                                <span>Orders</span>
+                            </div>
+                            <div class="visual-metric">
+                                <i data-lucide="credit-card"></i>
+                                <span>Payments</span>
+                            </div>
+                            <div class="visual-metric">
+                                <i data-lucide="mouse-pointer-click"></i>
+                                <span>Sessions</span>
+                            </div>
+                        </div>
+
+                        <div class="visual-caption">
+                            Shopify · Stripe · GA4 · BigQuery · dbt
+                        </div>
+                    </div>
+
+                    <div class="featured-project-content">
+                        <div class="project-meta">
+                            <span class="project-category">01 / DATA PLATFORM</span>
+                            <span class="project-status">Portfolio Project</span>
+                        </div>
+
+                        <h3>KivuCart Analytics Platform</h3>
+
+                        <p class="project-summary">
+                            Bringing e-commerce, payment, and website
+                            behavior data together to create a reliable
+                            foundation for business analytics.
+                        </p>
+
+                        <div class="project-detail">
+                            <h4>The challenge</h4>
+                            <p>
+                                E-commerce data is spread across different
+                                systems. Orders, payments, refunds, and
+                                website activity need to be connected
+                                before the business can understand its
+                                overall performance.
+                            </p>
+                        </div>
+
+                        <div class="project-detail">
+                            <h4>What I built</h4>
+                            <p>
+                                An EL ingestion workflow and a BigQuery
+                                analytics layer using dbt. The project
+                                includes staging models, business-focused
+                                fact tables, customer dimensions, payment
+                                analysis, and a website conversion funnel.
+                            </p>
+                        </div>
+
+                        <div class="project-detail">
+                            <h4>What it demonstrates</h4>
+                            <p>
+                                Working with multiple data sources,
+                                SQL transformations, data modeling,
+                                deduplication, and analytics-ready datasets.
+                            </p>
+                        </div>
+
+                        <div class="project-tags">
+                            <span>Python</span>
+                            <span>BigQuery</span>
+                            <span>dbt</span>
+                            <span>SQL</span>
+                            <span>Shopify</span>
+                            <span>Stripe</span>
+                            <span>GA4</span>
+                        </div>
+
+                        <a href="https://github.com/ND-Olivier/KivuCart-Analytics-Platform"
+                           target="_blank" rel="noopener noreferrer"
+                           class="project-link">
+                            Explore repository
+                            <i data-lucide="arrow-up-right"></i>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Olist -->
+                <article class="featured-project reverse-project">
+                    <div class="project-visual olist-visual">
+                        <div class="visual-top">
+                            <span>OLIST ANALYTICS</span>
+                            <span class="visual-dot"></span>
+                        </div>
+
+                        <div class="visual-title">
+                            <span>ECOMMERCE PERFORMANCE</span>
+                            <h3>Understanding the full order journey.</h3>
+                        </div>
+
+                        <div class="olist-chart">
+                            <div class="chart-bars">
+                                <span style="height: 38%"></span>
+                                <span style="height: 57%"></span>
+                                <span style="height: 46%"></span>
+                                <span style="height: 75%"></span>
+                                <span style="height: 62%"></span>
+                                <span style="height: 92%"></span>
+                                <span style="height: 78%"></span>
+                            </div>
+                        </div>
+
+                        <div class="visual-caption">
+                            Orders · Delivery · Reviews · Weather · FX
+                        </div>
+                    </div>
+
+                    <div class="featured-project-content">
+                        <div class="project-meta">
+                            <span class="project-category">02 / E-COMMERCE ANALYTICS</span>
+                            <span class="project-status">Portfolio Project</span>
+                        </div>
+
+                        <h3>Olist E-commerce Analytics</h3>
+
+                        <p class="project-summary">
+                            Exploring how order performance, delivery
+                            experience, and external factors relate to
+                            customer satisfaction.
+                        </p>
+
+                        <div class="project-detail">
+                            <h4>The challenge</h4>
+                            <p>
+                                E-commerce performance cannot be fully
+                                understood by looking at orders alone.
+                                Delivery information, customer reviews,
+                                and other external data can add useful
+                                business context.
+                            </p>
+                        </div>
+
+                        <div class="project-detail">
+                            <h4>What I built</h4>
+                            <p>
+                                A BigQuery and dbt analytics workflow
+                                that transforms Olist data into fact
+                                and dimension models. I also integrated
+                                historical weather and foreign exchange
+                                data to enrich the analysis.
+                            </p>
+                        </div>
+
+                        <div class="project-detail">
+                            <h4>What it demonstrates</h4>
+                            <p>
+                                External data integration, analytical
+                                modeling, data quality tests, revenue
+                                analysis, and Power BI reporting.
+                            </p>
+                        </div>
+
+                        <div class="project-tags">
+                            <span>BigQuery</span>
+                            <span>dbt</span>
+                            <span>SQL</span>
+                            <span>Python</span>
+                            <span>Power BI</span>
+                            <span>APIs</span>
+                        </div>
+
+                        <a href="https://github.com/ND-Olivier/olist-ecommerce-analytics"
+                           target="_blank" rel="noopener noreferrer"
+                           class="project-link">
+                            Explore repository
+                            <i data-lucide="arrow-up-right"></i>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Sales -->
+                <article class="featured-project">
+                    <div class="project-visual sales-visual">
+                        <div class="visual-top">
+                            <span>SALES ANALYTICS</span>
+                            <span class="visual-dot"></span>
+                        </div>
+
+                        <div class="visual-title">
+                            <span>SALES DATA WAREHOUSE</span>
+                            <h3>Reliable models for sales decisions.</h3>
+                        </div>
+
+                        <div class="sales-visual-flow">
+                            <div><i data-lucide="database"></i> PostgreSQL</div>
+                            <i data-lucide="arrow-down"></i>
+                            <div><i data-lucide="workflow"></i> dbt Models</div>
+                            <i data-lucide="arrow-down"></i>
+                            <div><i data-lucide="chart-column"></i> Power BI</div>
+                        </div>
+
+                        <div class="visual-caption">
+                            SQL · PostgreSQL · dbt · Power BI
+                        </div>
+                    </div>
+
+                    <div class="featured-project-content">
+                        <div class="project-meta">
+                            <span class="project-category">03 / ANALYTICS ENGINEERING</span>
+                            <span class="project-status">Portfolio Project</span>
+                        </div>
+
+                        <h3>Sales Analytics Platform</h3>
+
+                        <p class="project-summary">
+                            Building a structured analytics layer that
+                            turns operational sales data into consistent
+                            and reusable business models.
+                        </p>
+
+                        <div class="project-detail">
+                            <h4>The challenge</h4>
+                            <p>
+                                Raw business data needs clear definitions,
+                                consistent transformations, and reliable
+                                tests before it can support reporting
+                                and decision-making.
+                            </p>
+                        </div>
+
+                        <div class="project-detail">
+                            <h4>What I built</h4>
+                            <p>
+                                A PostgreSQL and dbt project with
+                                source definitions, staging models,
+                                transformations, and tested analytics
+                                models for sales reporting.
+                            </p>
+                        </div>
+
+                        <div class="project-detail">
+                            <h4>What it demonstrates</h4>
+                            <p>
+                                SQL development, relational data
+                                modeling, dbt workflows, data testing,
+                                and preparing business-ready datasets.
+                            </p>
+                        </div>
+
+                        <div class="project-tags">
+                            <span>PostgreSQL</span>
+                            <span>dbt</span>
+                            <span>SQL</span>
+                            <span>Power BI</span>
+                            <span>Git</span>
+                        </div>
+
+                        <a href="https://github.com/ND-Olivier/sales-analytics-platform"
+                           target="_blank" rel="noopener noreferrer"
+                           class="project-link">
+                            Explore repository
+                            <i data-lucide="arrow-up-right"></i>
+                        </a>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Other Projects -->
+        <section class="other-projects">
+            <div class="section-heading">
+                <span class="section-label">MORE EXPERIENCE</span>
+                <h2>Other Projects</h2>
+                <p>
+                    Additional work that has helped me strengthen
+                    my data processing, SQL, and analytical skills.
+                </p>
+            </div>
+
+            <div class="other-project-grid">
+
+                <article class="other-project-card">
+                    <div class="other-project-icon">
+                        <i data-lucide="file-spreadsheet"></i>
+                    </div>
+                    <span class="project-category">DATA PIPELINE</span>
+                    <h3>CSV / Excel / JSON to PostgreSQL Pipeline</h3>
+                    <p>
+                        A Python ETL workflow that extracts data from
+                        multiple file formats, cleans and validates it,
+                        then loads records into PostgreSQL using
+                        incremental upsert logic.
+                    </p>
+                    <div class="project-tags">
+                        <span>Python</span>
+                        <span>Pandas</span>
+                        <span>PostgreSQL</span>
+                    </div>
+                    <a href="https://github.com/ND-Olivier/csv-excel-json-to-postgresql-pipeline"
+                       target="_blank" rel="noopener noreferrer"
+                       class="project-link">
+                        View project <i data-lucide="arrow-up-right"></i>
+                    </a>
+                </article>
+
+                <article class="other-project-card">
+                    <div class="other-project-icon">
+                        <i data-lucide="chart-column"></i>
+                    </div>
+                    <span class="project-category">BUSINESS ANALYSIS</span>
+                    <h3>Superstore Sales Analysis</h3>
+                    <p>
+                        An analytical project exploring sales,
+                        profitability, and business performance
+                        using SQL Server and Power BI.
+                    </p>
+                    <div class="project-tags">
+                        <span>SQL Server</span>
+                        <span>Power BI</span>
+                    </div>
+                    <a href="https://github.com/ND-Olivier/superstore-sales-analysis"
+                       target="_blank" rel="noopener noreferrer"
+                       class="project-link">
+                        View project <i data-lucide="arrow-up-right"></i>
+                    </a>
+                </article>
+
+                <article class="other-project-card">
+                    <div class="other-project-icon">
+                        <i data-lucide="users"></i>
+                    </div>
+                    <span class="project-category">PEOPLE ANALYTICS</span>
+                    <h3>HR Analytics Project</h3>
+                    <p>
+                        Exploring workforce data and employee
+                        attrition patterns using Python, Pandas,
+                        and Power BI.
+                    </p>
+                    <div class="project-tags">
+                        <span>Python</span>
+                        <span>Pandas</span>
+                        <span>Power BI</span>
+                    </div>
+                    <a href="https://github.com/ND-Olivier/HR-analytics-project"
+                       target="_blank" rel="noopener noreferrer"
+                       class="project-link">
+                        View project <i data-lucide="arrow-up-right"></i>
+                    </a>
+                </article>
+
+                <article class="other-project-card">
+                    <div class="other-project-icon">
+                        <i data-lucide="package-search"></i>
+                    </div>
+                    <span class="project-category">PRODUCT ANALYTICS</span>
+                    <h3>Amazon Product Analytics</h3>
+                    <p>
+                        Analyzing product information, pricing,
+                        and discounts to explore product-level
+                        business patterns.
+                    </p>
+                    <div class="project-tags">
+                        <span>Excel</span>
+                        <span>Power BI</span>
+                    </div>
+                    <a href="https://github.com/ND-Olivier/Amazon-Product-Analytics"
+                       target="_blank" rel="noopener noreferrer"
+                       class="project-link">
+                        View project <i data-lucide="arrow-up-right"></i>
+                    </a>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Closing CTA -->
+        <section class="projects-cta">
+            <span class="section-label">WHAT'S NEXT?</span>
+            <h2>Let's build something meaningful with data.</h2>
+            <p>
+                I am always interested in learning, solving data
+                challenges, and contributing to projects that
+                create real business value.
+            </p>
+            <a href="contact.html" class="cta-button">
+                Get in touch
+                <i data-lucide="arrow-up-right"></i>
+            </a>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>© 2026 NDARISHIZE Olivier. Built with purpose.</p>
+        <a href="https://github.com/ND-Olivier"
+           target="_blank" rel="noopener noreferrer">
+            GitHub <i data-lucide="arrow-up-right"></i>
+        </a>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script>
+        if (window.lucide) {
+            lucide.createIcons();
+        }
+    </script>
+
+</body>
+</html>
